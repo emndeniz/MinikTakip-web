@@ -47,7 +47,7 @@ export default function KvkkV1() {
 
       <p>
         <strong>Başvuru adresi:</strong>{" "}
-        <a href="mailto:kvkk@miniktakip.app">kvkk@miniktakip.app</a>
+        <a href="mailto:kvkk@minicik.app">kvkk@minicik.app</a>
       </p>
 
       <p>

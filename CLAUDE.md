@@ -3,7 +3,7 @@
 # Web — MinikTakip
 
 Public marketing + legal pages site for MinikTakip (Next.js App Router, deployed on Vercel,
-domain `miniktakip.app`). No code repo of its own previously handled this — legal URLs used to
+domain `minicik.app`; the old `miniktakip.app` 308-redirects to it). No code repo of its own previously handled this — legal URLs used to
 live on `emndeniz/miniktakip-legal` (GitHub Pages, interim per `Release_Blockers.md` RB-07);
 this repo replaces that.
 
