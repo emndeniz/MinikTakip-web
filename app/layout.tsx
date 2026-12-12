@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MinikTakip",
-  description: "Gebelik ve bebek/çocuk takibi için MinikTakip.",
+  metadataBase: new URL("https://minicik.app"),
+  title: "Minicik",
+  description: "Gebelik ve bebek/çocuk takibi için Minicik.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
