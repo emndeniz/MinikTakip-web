@@ -25,6 +25,8 @@ export interface LandingContent {
     storeButton: string;
     androidNote: string;
     badge: string;
+    qrText: string;
+    qrAlt: string;
   };
   stages: {
     title: string;
@@ -71,6 +73,8 @@ export const tr: LandingContent = {
     storeButton: "App Store'dan indir",
     androidNote: "Android sürümü yakında.",
     badge: "iPhone için",
+    qrText: "Bilgisayardan mı bakıyorsunuz? Telefonunuzun kamerasıyla okutun.",
+    qrAlt: "App Store sayfasına giden QR kod",
   },
   stages: {
     title: "Dönemine göre şekillenir",
@@ -206,6 +210,8 @@ export const en: LandingContent = {
     storeButton: "Download on the App Store",
     androidNote: "Android version coming soon.",
     badge: "For iPhone",
+    qrText: "On a computer? Scan with your phone camera.",
+    qrAlt: "QR code linking to the App Store page",
   },
   stages: {
     title: "Shaped around your stage",

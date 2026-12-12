@@ -7,6 +7,7 @@ export const SITE_URL = "https://minicik.app";
 export function landingMetadata(locale: Locale): Metadata {
   const c = content[locale];
   const path = locale === "tr" ? "/" : "/en";
+  const image = `/og-${locale}.png`;
   return {
     title: c.meta.title,
     description: c.meta.description,
@@ -21,13 +22,13 @@ export function landingMetadata(locale: Locale): Metadata {
       description: c.meta.description,
       url: path,
       locale: locale === "tr" ? "tr_TR" : "en_US",
-      images: [{ url: "/app-icon.png", width: 256, height: 256, alt: c.appName }],
+      images: [{ url: image, width: 1200, height: 630, alt: c.appName }],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title: c.meta.title,
       description: c.meta.description,
-      images: ["/app-icon.png"],
+      images: [image],
     },
   };
 }

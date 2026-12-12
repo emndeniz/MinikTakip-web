@@ -252,6 +252,35 @@ footer.page-footer {
   font-size: 0.9rem;
 }
 
+.lp-qr {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 28px;
+  max-width: 28em;
+}
+
+.lp-qr-img {
+  flex: none;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  height: auto;
+}
+
+.lp-qr p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--foreground-dim);
+}
+
+/* Phones and tablets are already on the right device; the QR is for desktop visitors. */
+@media (max-width: 820px), (hover: none) {
+  .lp-qr {
+    display: none;
+  }
+}
+
 .lp-hero-art {
   position: relative;
   min-height: 300px;

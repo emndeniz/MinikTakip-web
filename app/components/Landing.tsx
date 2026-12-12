@@ -40,6 +40,10 @@ export default function Landing({ c }: { c: LandingContent }) {
               </a>
               <span className="lp-note">{c.hero.androidNote}</span>
             </div>
+            <div className="lp-qr">
+              <Image src="/qr-get.svg" alt={c.hero.qrAlt} width={104} height={104} unoptimized className="lp-qr-img" />
+              <p>{c.hero.qrText}</p>
+            </div>
           </div>
           <div className="lp-hero-art" aria-hidden="true">
             <div className="lp-art-card">
