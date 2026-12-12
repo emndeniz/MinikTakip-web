@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
       { source: "/privacy/latest", destination: "/privacy/v1", permanent: false },
       { source: "/terms/latest", destination: "/terms/v1", permanent: false },
       { source: "/kvkk/latest", destination: "/kvkk/v1", permanent: false },
+      // Short, stable link for the QR code on the landing page. The QR points here, so the
+      // destination (e.g. a store picker once Android is live) can change without a new QR.
+      { source: "/get", destination: "https://apps.apple.com/app/id6824304444", permanent: false },
     ];
   },
 };

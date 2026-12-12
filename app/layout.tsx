@@ -13,13 +13,27 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MinikTakip",
-  description: "Gebelik ve bebek/çocuk takibi için MinikTakip.",
+  metadataBase: new URL("https://minicik.app"),
+  title: "Minicik",
+  description: "Gebelik ve bebek/çocuk takibi için Minicik.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="tr" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html
+      lang="tr"
+      className={`${geistSans.variable} ${geistMono.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        {/* Apply a saved dark choice before first paint so there is no light flash. Light is the default. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}",
+          }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
