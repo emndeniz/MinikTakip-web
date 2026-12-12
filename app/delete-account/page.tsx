@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const DELETION_EMAIL = "kvkk@miniktakip.app";
+const DELETION_EMAIL = "kvkk@minicik.app";
 
 export default function DeleteAccount() {
   return (
@@ -21,7 +21,7 @@ export default function DeleteAccount() {
         <div className="meta">
           App: <strong>Minicik – My Tiny Baby - Baby Tracker</strong> (Android package{" "}
           <code>com.miniktakip.app</code>) · Developer: <strong>Barış Görgün</strong> ·
-          miniktakip.app
+          minicik.app
         </div>
 
         <p>
