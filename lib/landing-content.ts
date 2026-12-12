@@ -16,6 +16,7 @@ export interface LandingContent {
   switchHref: string;
   switchLabel: string;
   switchAria: string;
+  themeLabel: string;
   storeHref: string;
   meta: { title: string; description: string };
   hero: {
@@ -57,6 +58,7 @@ export const tr: LandingContent = {
   switchHref: "/?lang=en",
   switchLabel: "English",
   switchAria: "Switch to English",
+  themeLabel: "Açık / koyu tema arasında geçiş yap",
   storeHref: `https://apps.apple.com/tr/app/${SLUG}/${APP_STORE_ID}`,
   meta: {
     title: "Minicik – Hamilelik ve bebek takibi",
@@ -191,6 +193,7 @@ export const en: LandingContent = {
   switchHref: "/?lang=tr",
   switchLabel: "Türkçe",
   switchAria: "Türkçeye geç",
+  themeLabel: "Switch between light and dark theme",
   storeHref: `https://apps.apple.com/us/app/${SLUG}/${APP_STORE_ID}`,
   meta: {
     title: "My Tiny Baby – Pregnancy and baby tracker",

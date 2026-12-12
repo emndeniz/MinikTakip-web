@@ -1,6 +1,7 @@
 import Image from "next/image";
 import type { LandingContent } from "@/lib/landing-content";
 import Icon from "./Icons";
+import ThemeToggle from "./ThemeToggle";
 
 function AppleMark() {
   return (
@@ -18,9 +19,12 @@ export default function Landing({ c }: { c: LandingContent }) {
           <Image src="/app-icon.png" alt="" width={36} height={36} className="lp-brand-icon" />
           <span>{c.appName}</span>
         </a>
-        <a className="lp-switch" href={c.switchHref} aria-label={c.switchAria} hrefLang={c.lang === "tr" ? "en" : "tr"}>
-          {c.switchLabel}
-        </a>
+        <div className="lp-header-actions">
+          <ThemeToggle label={c.themeLabel} />
+          <a className="lp-switch" href={c.switchHref} aria-label={c.switchAria} hrefLang={c.lang === "tr" ? "en" : "tr"}>
+            {c.switchLabel}
+          </a>
+        </div>
       </header>
 
       <main>
