@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import DraftBanner from "@/app/components/DraftBanner";
 
 export const metadata: Metadata = {
-  title: "MinikTakip — Kullanım Koşulları (Taslak)",
+  title: "Minicik — Kullanım Koşulları (Taslak)",
   robots: { index: false, follow: false },
 };
 
@@ -11,11 +11,11 @@ export default function TermsV1() {
     <main className="container">
       <DraftBanner />
 
-      <h1>MinikTakip — Kullanım Koşulları</h1>
+      <h1>Minicik — Kullanım Koşulları</h1>
       <div className="meta">Sürüm: v1 (taslak) · Son güncelleme: 05.10.2026</div>
 
       <p>
-        MinikTakip&apos;i kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Bu metin, proje
+        Minicik&apos;i kullanarak aşağıdaki koşulları kabul etmiş olursunuz. Bu metin, proje
         ekibinin bugüne kadar aldığı ürün kararlarına dayanan bir taslaktır;{" "}
         <strong>hukuki bir görüş değildir</strong> ve hukuk danışmanı onayından
         (<code>OPS-003</code>) geçene kadar nihai kabul edilmemelidir.
@@ -23,7 +23,7 @@ export default function TermsV1() {
 
       <h2>Hizmetin Tanımı</h2>
       <p>
-        MinikTakip, gebelik ve bebek/çocuk takibine yönelik bir mobil uygulamadır. Takip ekranı,
+        Minicik, gebelik ve bebek/çocuk takibine yönelik bir mobil uygulamadır. Takip ekranı,
         Acil Kart, Dijital Sağlık Kasası, Alerjen Tanıtım Takibi, Sesli Günlük, Beslenme ve Diş
         Sağlığı rehberleri gibi modüller sunar. AI Danışman özelliği şu anda devre dışıdır.
       </p>
@@ -46,7 +46,7 @@ export default function TermsV1() {
 
       <h2>Fikri Mülkiyet</h2>
       <p>
-        Uygulamanın tasarımı, yazılımı ve editöryal içeriği MinikTakip&apos;e aittir. Dijital
+        Uygulamanın tasarımı, yazılımı ve editöryal içeriği Minicik&apos;e aittir. Dijital
         Sağlık Kasası&apos;na veya Albüm&apos;e yüklediğiniz kendi içerikleriniz (belge, fotoğraf
         vb.) size aittir; bunları yalnızca hizmeti size sunmak amacıyla işleriz.
       </p>
@@ -64,7 +64,7 @@ export default function TermsV1() {
       </p>
 
       <footer className="page-footer">
-        MinikTakip · <a href="/terms/latest">en güncel sürüme git</a>
+        Minicik · <a href="/terms/latest">en güncel sürüme git</a>
       </footer>
     </main>
   );
