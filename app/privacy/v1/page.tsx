@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import DraftBanner from "@/app/components/DraftBanner";
 
 export const metadata: Metadata = {
-  title: "MinikTakip — Gizlilik Politikası (Taslak)",
+  title: "Minicik — Gizlilik Politikası (Taslak)",
   robots: { index: false, follow: false },
 };
 
@@ -11,11 +11,11 @@ export default function PrivacyV1() {
     <main className="container">
       <DraftBanner />
 
-      <h1>MinikTakip — Gizlilik Politikası</h1>
+      <h1>Minicik — Gizlilik Politikası</h1>
       <div className="meta">Sürüm: v1 (taslak) · Son güncelleme: 05.10.2026</div>
 
       <p>
-        MinikTakip, gebelik ve bebek/çocuk takibine yönelik bir mobil uygulamadır. Bu sayfa,
+        Minicik, gebelik ve bebek/çocuk takibine yönelik bir mobil uygulamadır. Bu sayfa,
         hangi verileri topladığımızı, neden topladığımızı ve bu verilerle ilgili haklarınızı
         anlatır. Aşağıdaki bilgiler proje ekibinin bugüne kadar aldığı teknik/ürün kararlarına
         dayanır; <strong>hukuki bir görüş değildir</strong> ve hukuk danışmanı onayından
@@ -24,7 +24,7 @@ export default function PrivacyV1() {
 
       <h2>Veri Sorumlusu</h2>
       <p>
-        MinikTakip&apos;i işleten şirket henüz resmi olarak kurulmadı — bu adım mağaza yayınından
+        Minicik&apos;i işleten şirket henüz resmi olarak kurulmadı — bu adım mağaza yayınından
         önce tamamlanacak (bkz. Resmi yayın öncesi adımlar). Şirket kurulduğunda veri sorumlusunun
         tüzel kişilik bilgileri bu bölüme eklenecek.
       </p>
@@ -102,7 +102,7 @@ export default function PrivacyV1() {
       </p>
 
       <footer className="page-footer">
-        MinikTakip · <a href="/privacy/latest">en güncel sürüme git</a>
+        Minicik · <a href="/privacy/latest">en güncel sürüme git</a>
       </footer>
     </main>
   );

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "MinikTakip — KVKK Veri Sahibi Başvuru Kanalı",
+  title: "Minicik — KVKK Veri Sahibi Başvuru Kanalı",
   robots: { index: false, follow: false },
 };
 
@@ -58,7 +58,7 @@ export default function KvkkV1() {
       </p>
 
       <footer className="page-footer">
-        MinikTakip · <a href="/privacy/v1">Gizlilik Politikası</a> ·{" "}
+        Minicik · <a href="/privacy/v1">Gizlilik Politikası</a> ·{" "}
         <a href="/terms/v1">Kullanım Koşulları</a>
       </footer>
     </main>
