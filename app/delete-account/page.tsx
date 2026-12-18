@@ -93,7 +93,7 @@ export default function DeleteAccount() {
         <p>
           Questions about deletion or your personal data:{" "}
           <a href={`mailto:${DELETION_EMAIL}`}>{DELETION_EMAIL}</a>. See also our{" "}
-          <a href="/privacy/v1">Privacy Policy</a>.
+          <a href="/privacy/latest">Privacy Policy</a>.
         </p>
       </section>
 
@@ -166,12 +166,12 @@ export default function DeleteAccount() {
         <p>
           Silme veya kişisel verilerinizle ilgili sorular:{" "}
           <a href={`mailto:${DELETION_EMAIL}`}>{DELETION_EMAIL}</a> ·{" "}
-          <a href="/privacy/v1">Gizlilik Politikası</a>
+          <a href="/privacy/latest">Gizlilik Politikası</a>
         </p>
       </section>
 
       <footer className="page-footer">
-        Minicik · <a href="/privacy/v1">Gizlilik Politikası / Privacy Policy</a> ·{" "}
+        Minicik · <a href="/privacy/latest">Gizlilik Politikası / Privacy Policy</a> ·{" "}
         <a href="/terms/v1">Kullanım Koşulları / Terms</a>
       </footer>
     </main>
