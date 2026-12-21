@@ -172,7 +172,7 @@ export default function DeleteAccount() {
 
       <footer className="page-footer">
         Minicik · <a href="/privacy/latest">Gizlilik Politikası / Privacy Policy</a> ·{" "}
-        <a href="/terms/v1">Kullanım Koşulları / Terms</a>
+        <a href="/terms/latest">Kullanım Koşulları / Terms</a>
       </footer>
     </main>
   );
