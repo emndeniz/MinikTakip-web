@@ -83,6 +83,10 @@ export default function DeleteAccount() {
             removed, so they can no longer be traced to you.
           </li>
           <li>
+            Records of reports you made in the forum, including the ID of your deleted account, and
+            the results of automated moderation, to prevent abuse.
+          </li>
+          <li>
             Analytics and crash diagnostics that are not linked to your identity may remain in
             Google Firebase for its standard retention period.
           </li>
@@ -154,6 +158,10 @@ export default function DeleteAccount() {
             yanıtlarınız hesabınızla birlikte silinmez; anonim takma adınızla görünmeye devam
             eder. Bu içerikler ile hesabınız arasındaki bağ kalıcı olarak kaldırılır, size
             ulaştırılamaz.
+          </li>
+          <li>
+            Forumda yaptığınız şikâyetlerin kaydı (silinen hesabınızın kimliğiyle birlikte) ve otomatik
+            denetim sonuçları, kötüye kullanımı önlemek için.
           </li>
           <li>
             Kimliğinizle ilişkilendirilmemiş analiz ve çökme kayıtları, Google Firebase&apos;in
